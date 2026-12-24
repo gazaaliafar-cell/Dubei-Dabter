@@ -1,0 +1,6 @@
+{
+  "name": "Dubie Debter",
+  "description": "Offline-first trilingual shop credit ledger (ዱቤ ደብተር / Magoyta Daftara) for tracking customer credit, payments, balances, and monthly closings in Amharic, Qafar Af, and English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
