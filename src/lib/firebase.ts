@@ -2,18 +2,14 @@ import {initializeApp} from 'firebase/app';
 import {getAuth, GoogleAuthProvider} from 'firebase/auth';
 
 const firebaseConfig = {
-  apiKey: 'YOUR_API_KEY', // Firebase ላይ ያለውን ትክክለኛ apiKey አስገባ
+  apiKey: 'AIzaSyBSi85OW3pPOqw3Ahs6bPRWQoMWa9sM0pA',
   authDomain: 'with-ai-b83c2.firebaseapp.com',
   projectId: 'with-ai-b83c2',
   storageBucket: 'with-ai-b83c2.firebasestorage.app',
   messagingSenderId: '594573441318',
-  appId: 'YOUR_APP_ID', // ትክክለኛ appId አስገባ
+  appId: '1:594573441318:web:cf8e5252fbe017c138a9e7',
 };
 
-// ቁልፎቹ እስኪገቡ ድረስ መግቢያው ይዘለላል፣ አፑ አይቆለፍም
-export const isConfigured =
-  !firebaseConfig.apiKey.startsWith('YOUR_') && !firebaseConfig.appId.startsWith('YOUR_');
-
-export const auth = isConfigured ? getAuth(initializeApp(firebaseConfig)) : null;
+export const auth = getAuth(initializeApp(firebaseConfig));
 export const provider = new GoogleAuthProvider();
 provider.setCustomParameters({prompt: 'select_account'});
