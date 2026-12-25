@@ -1,3 +1,8 @@
-
 [{
   "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "app.vercel.dubei_dabter.twa",
+    "sha256_cert_fingerprints": ["F2:42:43:87:77:B7:12:01:D9:14:D8:78:91:26:E3:DD:AE:EF:C2:34:FA:FC:E6:21:D7:5B:09:79:C8:77:8E:60"]
+  }
+}]
